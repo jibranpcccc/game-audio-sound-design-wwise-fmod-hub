@@ -1,5 +1,23 @@
 [
   {
+    "id": "game-audio-sound-design-wwise-fmod-hub-discord-22",
+    "title": "Beatmakers Lounge Discord",
+    "platform": "Discord",
+    "category": "Hip Hop & Beats",
+    "memberCount": "38,000+ members",
+    "description": "Producer cookups, vinyl digging discussions, loop sharing, and vocal engineering tips.",
+    "joinUrl": "https://discord.gg/makinghiphop",
+    "tags": [
+      "hiphop",
+      "beats",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "game-audio-sound-design-wwise-fmod-hub-discord-21",
     "title": "EDM Producers Hub Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -391,23 +409,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-11-18"
-  },
-  {
-    "id": "game-audio-sound-design-wwise-fmod-hub-discord-22",
-    "title": "Beatmakers Lounge Discord",
-    "platform": "Discord",
-    "category": "Hip Hop & Beats",
-    "memberCount": "38,000+ members",
-    "description": "Producer cookups, vinyl digging discussions, loop sharing, and vocal engineering tips.",
-    "joinUrl": "https://discord.gg/makinghiphop",
-    "tags": [
-      "hiphop",
-      "beats",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "game-audio-sound-design-wwise-fmod-hub-telegram-23",
